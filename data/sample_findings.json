@@ -1,0 +1,48 @@
+{
+  "assets": [
+    { "id": 1, "name": "Payments-DB", "internet_facing": true, "criticality": 5, "data_sensitivity": 5 },
+    { "id": 2, "name": "Internal-Wiki", "internet_facing": false, "criticality": 2, "data_sensitivity": 2 },
+    { "id": 3, "name": "API-Gateway", "internet_facing": true, "criticality": 4, "data_sensitivity": 3 }
+  ],
+  "findings": [
+    {
+      "id": "F-001",
+      "title": "SQL Injection risk in payment endpoint",
+      "category": "Authentication",
+      "asset_id": 1,
+      "cvss": 7.5,
+      "exploit_available": true,
+      "observed_in_logs": true,
+      "exposure": "External",
+      "control_coverage": 2,
+      "detection_gap": true,
+      "confidence": 0.9
+    },
+    {
+      "id": "F-002",
+      "title": "Outdated OpenSSL on internal wiki server",
+      "category": "Vulnerability Management",
+      "asset_id": 2,
+      "cvss": 9.8,
+      "exploit_available": true,
+      "observed_in_logs": false,
+      "exposure": "Internal",
+      "control_coverage": 4,
+      "detection_gap": false,
+      "confidence": 0.8
+    },
+    {
+      "id": "F-003",
+      "title": "Public bucket misconfiguration",
+      "category": "Cloud Security",
+      "asset_id": 3,
+      "cvss": 6.4,
+      "exploit_available": false,
+      "observed_in_logs": false,
+      "exposure": "External",
+      "control_coverage": 3,
+      "detection_gap": true,
+      "confidence": 0.85
+    }
+  ]
+}

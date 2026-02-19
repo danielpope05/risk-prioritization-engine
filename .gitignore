@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database & output
+risk_engine.db
+risk_report.csv
+
+# OS / Editor
+.DS_Store
+.vscode/
